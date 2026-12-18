@@ -1,0 +1,16 @@
+======================================================================
+PROJECT STRUCTURE
+======================================================================
+Root: C:\Word2Vec Practical Implementation\word2Vec-Practical-Implementation.ipynb
+
+├── python github_setup.py
+├── README.md
+└── word2Vec-Practical-Implementation.ipynb.ipynb
+
+======================================================================
+SUMMARY
+======================================================================
+Folders: 0
+Files shown: 3
+CSV files: 0
+======================================================================
