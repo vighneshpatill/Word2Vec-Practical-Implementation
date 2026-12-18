@@ -72,5 +72,6 @@ Note: The model is large and is downloaded automatically when loading it for the
 
 ## Author
 
-Sakshi Terdale
+**Vighnesh Patil**
+https://github.com/vighneshpatill
 
